@@ -11,3 +11,13 @@ SMS Code | - | OTP + 傳送到手機的簡訊 | （常設過期） | 是 | 是 |
 Push Notification OTP | - | 用戶點擊通知驗證（如 Duo、Authy Push） | 是 | 是 | 是 | 公司內部 2FA 系統 | 體驗好、安全性高 | 需 App + 網路連線
 Email OTP | - | 發送到電子信箱的一次性密碼 | 是 | 是 | 是 | 忘記密碼、登入驗證 | 普及率高 | 易被駭客釣魚入侵信箱
 Biometric OTP | - | 結合一次性密碼與生物辨識（指紋、臉部） | 是 | 是 | 是 | 高安全性場景 | 雙重認證效果強 | 實作複雜、成本高
+
+## 思考一下使用場景
+
+想法 | 建議使用的驗證方式
+-- | --
+想要高安全性、離線也能用 | TOTP / HOTP
+想快速整合、不寫 App | SMS 或 Email OTP
+想避免 OTP 遭攔截、體驗好 | Push 通知 OTP（如 Duo）
+想在企業內部強化控管 | TOTP 搭配 MDM 或 OTP Token
+想自建 2FA 系統 | TOTP（配合 speakeasy、pyotp 等套件）
