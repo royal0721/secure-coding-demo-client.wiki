@@ -21,3 +21,5 @@ Biometric OTP | - | 結合一次性密碼與生物辨識（指紋、臉部） | 
 想避免 OTP 遭攔截、體驗好 | Push 通知 OTP（如 Duo）
 想在企業內部強化控管 | TOTP 搭配 MDM 或 OTP Token
 想自建 2FA 系統 | TOTP（配合 speakeasy、pyotp 等套件）
+
+- 以上感謝 GPT 幫忙整理
